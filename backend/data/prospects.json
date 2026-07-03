@@ -1,0 +1,582 @@
+[
+  {
+    "id": "LEAD-001",
+    "name": "Rajesh Kumar Sharma",
+    "age": 34,
+    "gender": "Male",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "occupation": "Software Engineer",
+    "monthly_income": 145000,
+    "employer": "Tata Consultancy Services",
+    "digital_signals": {
+      "loan_page_visits": 12,
+      "investment_page_visits": 8,
+      "mobile_app_sessions": 45,
+      "upi_transactions_monthly": 87
+    },
+    "life_events": ["home_purchase_intent", "recent_promotion"],
+    "existing_products": ["Savings Account"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9876543210",
+      "email": "rajesh.sharma@gmail.com",
+      "whatsapp": "+91-9876543210"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 87,
+    "lead_score_reasoning": "High-income IT professional at TCS with strong home purchase intent signals. 12 home loan page visits in last 30 days. Active digital footprint with 45 app sessions. Currently holds only a savings account — significant cross-sell opportunity for home loan, credit card, and investment products.",
+    "created_at": "2026-06-15T10:30:00Z"
+  },
+  {
+    "id": "LEAD-002",
+    "name": "Priya Venkatesh",
+    "age": 28,
+    "gender": "Female",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "occupation": "Product Manager",
+    "monthly_income": 175000,
+    "employer": "Flipkart",
+    "digital_signals": {
+      "loan_page_visits": 3,
+      "investment_page_visits": 22,
+      "mobile_app_sessions": 60,
+      "upi_transactions_monthly": 120
+    },
+    "life_events": ["new_job", "investment_planning"],
+    "existing_products": ["Salary Account", "Debit Card"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9845123456",
+      "email": "priya.v@outlook.com",
+      "whatsapp": "+91-9845123456"
+    },
+    "acquisition_stage": "engaged",
+    "lead_score": 92,
+    "lead_score_reasoning": "Recently joined Flipkart with a substantial salary upgrade. Extremely high investment page engagement (22 visits) signals strong wealth management interest. 120 UPI transactions indicate heavy digital banking usage. Prime candidate for Mutual Fund SIP, Premium Credit Card, and Fixed Deposit products.",
+    "created_at": "2026-06-10T14:20:00Z"
+  },
+  {
+    "id": "LEAD-003",
+    "name": "Amit Patel",
+    "age": 42,
+    "gender": "Male",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "occupation": "Business Owner",
+    "monthly_income": 200000,
+    "employer": "Self-employed (Textile Trading)",
+    "digital_signals": {
+      "loan_page_visits": 7,
+      "investment_page_visits": 15,
+      "mobile_app_sessions": 30,
+      "upi_transactions_monthly": 200
+    },
+    "life_events": ["business_expansion", "child_education"],
+    "existing_products": ["Current Account", "Fixed Deposit"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9825678901",
+      "email": "amit.patel.textiles@gmail.com",
+      "whatsapp": "+91-9825678901"
+    },
+    "acquisition_stage": "engaged",
+    "lead_score": 85,
+    "lead_score_reasoning": "Established businessman with high monthly income and significant UPI transaction volume (200/month). Child education planning signals opportunity for recurring deposits and insurance products. Business expansion interest opens doors for business loans. Already has current account and FD — deepen relationship with insurance and SIP.",
+    "created_at": "2026-06-12T09:15:00Z"
+  },
+  {
+    "id": "LEAD-004",
+    "name": "Sneha Reddy",
+    "age": 26,
+    "gender": "Female",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "occupation": "Data Analyst",
+    "monthly_income": 65000,
+    "employer": "Deloitte India",
+    "digital_signals": {
+      "loan_page_visits": 1,
+      "investment_page_visits": 18,
+      "mobile_app_sessions": 55,
+      "upi_transactions_monthly": 95
+    },
+    "life_events": ["first_job_anniversary", "investment_planning"],
+    "existing_products": ["Salary Account"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9701234567",
+      "email": "sneha.reddy@deloitte.com",
+      "whatsapp": "+91-9701234567"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 74,
+    "lead_score_reasoning": "Young professional at Deloitte with growing income potential. Very high investment page visits (18) suggest readiness for first investment products. Moderate income but high digital engagement. Best targets: Entry-level Credit Card, Recurring Deposit, and Mutual Fund SIP for wealth building.",
+    "created_at": "2026-06-18T11:45:00Z"
+  },
+  {
+    "id": "LEAD-005",
+    "name": "Vikram Singh Rathore",
+    "age": 38,
+    "gender": "Male",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "occupation": "Government Officer (IAS)",
+    "monthly_income": 120000,
+    "employer": "Government of Rajasthan",
+    "digital_signals": {
+      "loan_page_visits": 15,
+      "investment_page_visits": 5,
+      "mobile_app_sessions": 20,
+      "upi_transactions_monthly": 40
+    },
+    "life_events": ["home_purchase_intent", "recent_marriage"],
+    "existing_products": ["Savings Account", "PPF"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9414567890",
+      "email": "vikram.rathore@gov.in",
+      "whatsapp": "+91-9414567890"
+    },
+    "acquisition_stage": "onboarding",
+    "lead_score": 90,
+    "lead_score_reasoning": "IAS officer with stable government income and excellent loan eligibility. Recently married with strong home purchase intent (15 loan page visits). Government employees get preferential interest rates. Hindi-preferred customer — personalized communication needed. High-value target for Home Loan, Life Insurance, and Joint Account products.",
+    "created_at": "2026-06-08T08:00:00Z"
+  },
+  {
+    "id": "LEAD-006",
+    "name": "Ananya Chatterjee",
+    "age": 31,
+    "gender": "Female",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "occupation": "Doctor (MBBS, MD)",
+    "monthly_income": 150000,
+    "employer": "Apollo Hospitals",
+    "digital_signals": {
+      "loan_page_visits": 5,
+      "investment_page_visits": 12,
+      "mobile_app_sessions": 35,
+      "upi_transactions_monthly": 60
+    },
+    "life_events": ["new_job", "car_purchase_intent"],
+    "existing_products": ["Savings Account", "Credit Card (Basic)"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9830456789",
+      "email": "dr.ananya.c@apollohospitals.com",
+      "whatsapp": "+91-9830456789"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 82,
+    "lead_score_reasoning": "Medical professional with high income stability and growth trajectory. Car purchase intent detected from browsing patterns. Currently has basic credit card — upgrade opportunity to premium tier. Doctors qualify for special professional loan rates. Targets: Car Loan, Credit Card upgrade, Mutual Fund SIP, and Life Insurance.",
+    "created_at": "2026-06-14T16:30:00Z"
+  },
+  {
+    "id": "LEAD-007",
+    "name": "Mohd. Faizal Khan",
+    "age": 29,
+    "gender": "Male",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "occupation": "CA (Chartered Accountant)",
+    "monthly_income": 95000,
+    "employer": "KPMG India",
+    "digital_signals": {
+      "loan_page_visits": 2,
+      "investment_page_visits": 25,
+      "mobile_app_sessions": 70,
+      "upi_transactions_monthly": 110
+    },
+    "life_events": ["investment_planning", "tax_planning"],
+    "existing_products": ["Savings Account"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9415789012",
+      "email": "faizal.khan@kpmg.com",
+      "whatsapp": "+91-9415789012"
+    },
+    "acquisition_stage": "discovered",
+    "lead_score": 78,
+    "lead_score_reasoning": "Chartered Accountant at KPMG with strong financial literacy. Extremely high investment page visits (25) and app engagement (70 sessions). Tax planning signals — likely looking for tax-saving instruments. Hindi-preferred. Prime candidate for ELSS Mutual Funds, Fixed Deposits, and Life Insurance with tax benefits.",
+    "created_at": "2026-06-20T13:00:00Z"
+  },
+  {
+    "id": "LEAD-008",
+    "name": "Deepika Nair",
+    "age": 35,
+    "gender": "Female",
+    "city": "Kochi",
+    "state": "Kerala",
+    "occupation": "IT Architect",
+    "monthly_income": 190000,
+    "employer": "Infosys",
+    "digital_signals": {
+      "loan_page_visits": 20,
+      "investment_page_visits": 10,
+      "mobile_app_sessions": 40,
+      "upi_transactions_monthly": 75
+    },
+    "life_events": ["home_purchase_intent", "investment_planning"],
+    "existing_products": ["Salary Account", "Credit Card (Gold)", "Recurring Deposit"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9447890123",
+      "email": "deepika.nair@infosys.com",
+      "whatsapp": "+91-9447890123"
+    },
+    "acquisition_stage": "onboarding",
+    "lead_score": 95,
+    "lead_score_reasoning": "Senior IT professional with near-₹2L monthly income. Very high loan page engagement (20 visits) indicates imminent home purchase decision. Already an active customer with salary account, gold credit card, and RD — high trust level. Ready for Home Loan conversion. Secondary targets: Premium Credit Card upgrade and Mutual Fund SIP.",
+    "created_at": "2026-06-05T07:30:00Z"
+  },
+  {
+    "id": "LEAD-009",
+    "name": "Suresh Yadav",
+    "age": 45,
+    "gender": "Male",
+    "city": "Patna",
+    "state": "Bihar",
+    "occupation": "School Principal",
+    "monthly_income": 55000,
+    "employer": "Delhi Public School, Patna",
+    "digital_signals": {
+      "loan_page_visits": 3,
+      "investment_page_visits": 6,
+      "mobile_app_sessions": 15,
+      "upi_transactions_monthly": 25
+    },
+    "life_events": ["child_education", "retirement_planning"],
+    "existing_products": ["Savings Account", "Fixed Deposit"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9431012345",
+      "email": "suresh.yadav@dpspatna.edu.in",
+      "whatsapp": "+91-9431012345"
+    },
+    "acquisition_stage": "discovered",
+    "lead_score": 52,
+    "lead_score_reasoning": "Education sector professional with moderate income. Child education planning signals interest in education loans or child savings plans. Retirement planning need — opportunity for pension products and life insurance. Lower digital engagement but steady customer. Hindi-preferred. Needs nurturing approach with RD, Insurance, and SIP products.",
+    "created_at": "2026-06-22T10:00:00Z"
+  },
+  {
+    "id": "LEAD-010",
+    "name": "Kavitha Sundaram",
+    "age": 33,
+    "gender": "Female",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "occupation": "Marketing Director",
+    "monthly_income": 160000,
+    "employer": "Zoho Corporation",
+    "digital_signals": {
+      "loan_page_visits": 8,
+      "investment_page_visits": 14,
+      "mobile_app_sessions": 50,
+      "upi_transactions_monthly": 90
+    },
+    "life_events": ["recent_promotion", "investment_planning"],
+    "existing_products": ["Salary Account", "Credit Card (Platinum)"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9840567890",
+      "email": "kavitha.s@zoho.com",
+      "whatsapp": "+91-9840567890"
+    },
+    "acquisition_stage": "engaged",
+    "lead_score": 88,
+    "lead_score_reasoning": "Recently promoted Marketing Director at Zoho with high income. Strong investment interest (14 page visits) post-promotion salary hike. Already a platinum credit card holder — opportunity to deepen investment relationship. High digital engagement. Targets: Mutual Fund SIP, Fixed Deposit, and Life Insurance.",
+    "created_at": "2026-06-11T12:15:00Z"
+  },
+  {
+    "id": "LEAD-011",
+    "name": "Arjun Mehta",
+    "age": 27,
+    "gender": "Male",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "occupation": "Startup Founder",
+    "monthly_income": 80000,
+    "employer": "Self-employed (FinTech Startup)",
+    "digital_signals": {
+      "loan_page_visits": 10,
+      "investment_page_visits": 7,
+      "mobile_app_sessions": 65,
+      "upi_transactions_monthly": 150
+    },
+    "life_events": ["business_expansion", "new_venture"],
+    "existing_products": ["Current Account"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9881234567",
+      "email": "arjun@fintechstartup.in",
+      "whatsapp": "+91-9881234567"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 71,
+    "lead_score_reasoning": "Young entrepreneur in FinTech space with variable but growing income. Very high UPI transaction volume (150/month) and app engagement (65 sessions) show digital-first preference. Business expansion signals need for credit facilities. Targets: Business Loan, Credit Card, and Current Account upgrade with better transaction limits.",
+    "created_at": "2026-06-17T15:45:00Z"
+  },
+  {
+    "id": "LEAD-012",
+    "name": "Meera Joshi",
+    "age": 40,
+    "gender": "Female",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "occupation": "Senior Bank Manager",
+    "monthly_income": 110000,
+    "employer": "State Bank of India (competitor)",
+    "digital_signals": {
+      "loan_page_visits": 6,
+      "investment_page_visits": 20,
+      "mobile_app_sessions": 25,
+      "upi_transactions_monthly": 55
+    },
+    "life_events": ["investment_planning", "child_education"],
+    "existing_products": [],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9370345678",
+      "email": "meera.joshi@gmail.com",
+      "whatsapp": "+91-9370345678"
+    },
+    "acquisition_stage": "discovered",
+    "lead_score": 68,
+    "lead_score_reasoning": "Interesting prospect — senior banker at competitor SBI exploring our investment products (20 visits). Financially savvy customer who knows banking inside out. No existing products with us — pure acquisition opportunity. Child education planning signals. Requires sophisticated pitch. Targets: Premium investment products, SIP, and competitive FD rates.",
+    "created_at": "2026-06-19T09:30:00Z"
+  },
+  {
+    "id": "LEAD-013",
+    "name": "Ravi Shankar Tiwari",
+    "age": 50,
+    "gender": "Male",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "occupation": "Retired Army Officer",
+    "monthly_income": 75000,
+    "employer": "Retired (Indian Army, Colonel)",
+    "digital_signals": {
+      "loan_page_visits": 1,
+      "investment_page_visits": 10,
+      "mobile_app_sessions": 10,
+      "upi_transactions_monthly": 20
+    },
+    "life_events": ["retirement_planning", "pension_optimization"],
+    "existing_products": ["Savings Account", "Fixed Deposit"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9415456789",
+      "email": "col.tiwari.ret@gmail.com",
+      "whatsapp": "+91-9415456789"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 63,
+    "lead_score_reasoning": "Retired Army Colonel with stable pension income. Investment page visits suggest desire to grow retirement corpus. Lower digital engagement but consistent. Defence personnel get special banking benefits. Hindi-preferred. Targets: Senior Citizen FD (higher rates), Monthly Income Scheme, Life Insurance, and Pension Account optimization.",
+    "created_at": "2026-06-16T08:00:00Z"
+  },
+  {
+    "id": "LEAD-014",
+    "name": "Nisha Agarwal",
+    "age": 30,
+    "gender": "Female",
+    "city": "Delhi",
+    "state": "Delhi",
+    "occupation": "Lawyer",
+    "monthly_income": 130000,
+    "employer": "Cyril Amarchand Mangaldas",
+    "digital_signals": {
+      "loan_page_visits": 14,
+      "investment_page_visits": 9,
+      "mobile_app_sessions": 38,
+      "upi_transactions_monthly": 70
+    },
+    "life_events": ["home_purchase_intent", "recent_marriage"],
+    "existing_products": ["Savings Account", "Credit Card (Gold)"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9811234567",
+      "email": "nisha.agarwal@cyrilshroff.com",
+      "whatsapp": "+91-9811234567"
+    },
+    "acquisition_stage": "engaged",
+    "lead_score": 86,
+    "lead_score_reasoning": "Corporate lawyer at top-tier law firm with strong income. Recently married with clear home purchase intent (14 loan page visits). Legal professionals have excellent loan eligibility. Already a gold credit card holder. Targets: Home Loan with competitive rates, Platinum Credit Card upgrade, Joint Account, and Life Insurance.",
+    "created_at": "2026-06-13T11:00:00Z"
+  },
+  {
+    "id": "LEAD-015",
+    "name": "Sanjay Gupta",
+    "age": 47,
+    "gender": "Male",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "occupation": "Surgeon",
+    "monthly_income": 200000,
+    "employer": "PGIMER Chandigarh",
+    "digital_signals": {
+      "loan_page_visits": 4,
+      "investment_page_visits": 16,
+      "mobile_app_sessions": 22,
+      "upi_transactions_monthly": 45
+    },
+    "life_events": ["investment_planning", "child_education", "retirement_planning"],
+    "existing_products": ["Savings Account", "Fixed Deposit", "Credit Card (Platinum)"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9876012345",
+      "email": "dr.sgupta@pgimer.edu.in",
+      "whatsapp": "+91-9876012345"
+    },
+    "acquisition_stage": "engaged",
+    "lead_score": 83,
+    "lead_score_reasoning": "Senior surgeon at premier medical institute with top-bracket income (₹2L/month). Multiple life events — child education and retirement planning create multi-product opportunity. Already has FD and platinum card. Investment page visits (16) signal portfolio diversification intent. Targets: SIP, ULIP, Education Loan referral, and NPS.",
+    "created_at": "2026-06-09T14:00:00Z"
+  },
+  {
+    "id": "LEAD-016",
+    "name": "Pooja Bhandari",
+    "age": 25,
+    "gender": "Female",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "occupation": "Content Creator / Freelancer",
+    "monthly_income": 45000,
+    "employer": "Self-employed (YouTube/Instagram)",
+    "digital_signals": {
+      "loan_page_visits": 2,
+      "investment_page_visits": 4,
+      "mobile_app_sessions": 80,
+      "upi_transactions_monthly": 180
+    },
+    "life_events": ["first_income_milestone", "investment_planning"],
+    "existing_products": ["Savings Account"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9410567890",
+      "email": "pooja.creates@gmail.com",
+      "whatsapp": "+91-9410567890"
+    },
+    "acquisition_stage": "discovered",
+    "lead_score": 55,
+    "lead_score_reasoning": "Young digital content creator with irregular but growing income. Extremely high app engagement (80 sessions) and UPI usage (180 transactions) — digital-native user. Variable income makes traditional products harder but creates opportunity for flexible savings. Hindi-preferred. Targets: Recurring Deposit, Basic Credit Card, and starter SIP.",
+    "created_at": "2026-06-21T17:30:00Z"
+  },
+  {
+    "id": "LEAD-017",
+    "name": "Karthik Iyer",
+    "age": 36,
+    "gender": "Male",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "occupation": "Textile Mill Owner",
+    "monthly_income": 180000,
+    "employer": "Self-employed (Iyer Textiles Pvt Ltd)",
+    "digital_signals": {
+      "loan_page_visits": 9,
+      "investment_page_visits": 11,
+      "mobile_app_sessions": 28,
+      "upi_transactions_monthly": 130
+    },
+    "life_events": ["business_expansion", "home_purchase_intent"],
+    "existing_products": ["Current Account", "Overdraft Facility"],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9842345678",
+      "email": "karthik@iyertextiles.com",
+      "whatsapp": "+91-9842345678"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 80,
+    "lead_score_reasoning": "Established business owner with strong income and existing banking relationship (current account + overdraft). Business expansion and home purchase signals create dual opportunity. High UPI volume (130) indicates business transactions through digital channels. Targets: Business Expansion Loan, Home Loan, and investment products for business profits.",
+    "created_at": "2026-06-14T10:30:00Z"
+  },
+  {
+    "id": "LEAD-018",
+    "name": "Aisha Siddiqui",
+    "age": 32,
+    "gender": "Female",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "occupation": "Pharmacist",
+    "monthly_income": 60000,
+    "employer": "Medanta Pharmacy Chain",
+    "digital_signals": {
+      "loan_page_visits": 11,
+      "investment_page_visits": 3,
+      "mobile_app_sessions": 32,
+      "upi_transactions_monthly": 50
+    },
+    "life_events": ["car_purchase_intent", "new_job"],
+    "existing_products": ["Savings Account"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9302456789",
+      "email": "aisha.siddiqui@medanta.org",
+      "whatsapp": "+91-9302456789"
+    },
+    "acquisition_stage": "qualified",
+    "lead_score": 69,
+    "lead_score_reasoning": "Healthcare professional who recently joined Medanta chain. Car purchase intent detected (11 loan page visits). Moderate income with stable employment. New job means opportunity for salary account migration. Hindi-preferred customer from Indore. Targets: Car Loan, Salary Account, and Basic Credit Card.",
+    "created_at": "2026-06-19T13:15:00Z"
+  },
+  {
+    "id": "LEAD-019",
+    "name": "Rohan Das",
+    "age": 23,
+    "gender": "Male",
+    "city": "Guwahati",
+    "state": "Assam",
+    "occupation": "Junior Software Developer",
+    "monthly_income": 35000,
+    "employer": "Wipro Technologies",
+    "digital_signals": {
+      "loan_page_visits": 1,
+      "investment_page_visits": 2,
+      "mobile_app_sessions": 90,
+      "upi_transactions_monthly": 200
+    },
+    "life_events": ["first_job", "financial_planning_start"],
+    "existing_products": [],
+    "preferred_language": "en",
+    "contact": {
+      "phone": "+91-9864567890",
+      "email": "rohan.das@wipro.com",
+      "whatsapp": "+91-9864567890"
+    },
+    "acquisition_stage": "discovered",
+    "lead_score": 45,
+    "lead_score_reasoning": "Fresh graduate in first job at Wipro. Extremely high digital engagement (90 app sessions, 200 UPI transactions) but minimal loan/investment browsing — still exploring. No existing products — greenfield acquisition. Lower income but high lifetime value potential as career grows. Targets: Salary Account, Zero-balance Savings Account, and starter Credit Card.",
+    "created_at": "2026-06-23T09:00:00Z"
+  },
+  {
+    "id": "LEAD-020",
+    "name": "Sunita Devi Choudhary",
+    "age": 55,
+    "gender": "Female",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "occupation": "Retired Teacher",
+    "monthly_income": 40000,
+    "employer": "Retired (Govt. Senior Secondary School)",
+    "digital_signals": {
+      "loan_page_visits": 0,
+      "investment_page_visits": 8,
+      "mobile_app_sessions": 8,
+      "upi_transactions_monthly": 12
+    },
+    "life_events": ["retirement_planning", "pension_optimization"],
+    "existing_products": ["Savings Account", "Fixed Deposit"],
+    "preferred_language": "hi",
+    "contact": {
+      "phone": "+91-9414890123",
+      "email": "sunita.choudhary@gmail.com",
+      "whatsapp": "+91-9414890123"
+    },
+    "acquisition_stage": "converted",
+    "lead_score": 58,
+    "lead_score_reasoning": "Retired government teacher with pension income. Already converted with savings account and FD. Investment page visits (8) indicate interest in better returns on retirement corpus. Low digital activity but consistent. Hindi-preferred senior citizen. Upsell targets: Senior Citizen FD (higher interest), Monthly Income Scheme, and Health Insurance.",
+    "created_at": "2026-06-01T07:00:00Z"
+  }
+]

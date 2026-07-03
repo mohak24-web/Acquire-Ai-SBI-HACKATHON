@@ -1,0 +1,268 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "SmartSave Savings Account",
+    "category": "Deposits",
+    "description": "A feature-rich savings account with high interest rates, zero minimum balance for digital-only variant, and seamless UPI integration. Earn up to 4% p.a. interest with quarterly compounding.",
+    "features": [
+      "4% p.a. interest rate (up to ₹10L balance)",
+      "Zero minimum balance (Digital variant)",
+      "Free unlimited UPI transactions",
+      "Complimentary RuPay Debit Card",
+      "Free NEFT/RTGS/IMPS transfers",
+      "Instant account opening via Video KYC",
+      "Auto-sweep to FD for balances above ₹1L",
+      "Integrated budgeting and expense tracking"
+    ],
+    "eligibility_criteria": {
+      "min_age": 18,
+      "max_age": 70,
+      "min_income": 0,
+      "documents": ["Aadhaar Card", "PAN Card", "Address Proof"],
+      "kyc_type": "Video KYC / In-branch"
+    },
+    "interest_rate_range": "3.0% - 4.0% p.a.",
+    "min_income_required": 0,
+    "documents_required": ["Aadhaar Card", "PAN Card", "1 Passport-size Photo"]
+  },
+  {
+    "id": "PROD-002",
+    "name": "CorpEdge Salary Account",
+    "category": "Deposits",
+    "description": "Premium salary account for corporate employees with zero balance requirement, higher ATM withdrawal limits, and exclusive lifestyle benefits. Includes complimentary health insurance cover.",
+    "features": [
+      "Zero minimum balance always",
+      "₹1L daily ATM withdrawal limit",
+      "Complimentary ₹2L health insurance",
+      "Salary advance up to 2x monthly salary",
+      "Premium Visa Debit Card",
+      "Discounted locker rental",
+      "Priority customer service",
+      "Auto-invest spare change feature"
+    ],
+    "eligibility_criteria": {
+      "min_age": 21,
+      "max_age": 60,
+      "min_income": 25000,
+      "documents": ["Company ID", "Salary Slip (3 months)", "Aadhaar Card", "PAN Card"],
+      "kyc_type": "Employer-verified / Video KYC"
+    },
+    "interest_rate_range": "3.5% - 4.0% p.a.",
+    "min_income_required": 25000,
+    "documents_required": ["Aadhaar Card", "PAN Card", "3 Months Salary Slips", "Company ID Card"]
+  },
+  {
+    "id": "PROD-003",
+    "name": "RewardsPro Credit Card (Silver)",
+    "category": "Cards",
+    "description": "Entry-level credit card perfect for young professionals. Earn reward points on every spend, enjoy fuel surcharge waiver, and build your credit history with responsible usage.",
+    "features": [
+      "1 Reward Point per ₹100 spent",
+      "1% fuel surcharge waiver",
+      "Up to 45 days interest-free period",
+      "₹500 annual fee (waived on ₹50K annual spend)",
+      "Movie ticket offers (Buy 1 Get 1)",
+      "EMI conversion on large purchases",
+      "Contactless payments enabled",
+      "5% cashback on online shopping"
+    ],
+    "eligibility_criteria": {
+      "min_age": 21,
+      "max_age": 65,
+      "min_income": 25000,
+      "documents": ["Income Proof", "Address Proof", "PAN Card", "Aadhaar Card"],
+      "kyc_type": "Standard KYC"
+    },
+    "interest_rate_range": "36% - 42% p.a. (on revolving credit)",
+    "min_income_required": 25000,
+    "documents_required": ["PAN Card", "Aadhaar Card", "3 Months Salary Slips / ITR"]
+  },
+  {
+    "id": "PROD-004",
+    "name": "ElitePlus Credit Card (Platinum)",
+    "category": "Cards",
+    "description": "Premium credit card for high-income professionals. Airport lounge access, comprehensive travel insurance, and accelerated reward earnings. Experience banking at its finest.",
+    "features": [
+      "5 Reward Points per ₹100 spent",
+      "Complimentary domestic airport lounge access (8/year)",
+      "₹25L travel insurance cover",
+      "2% fuel surcharge waiver (up to ₹500/month)",
+      "Concierge services 24/7",
+      "Golf privileges at select courses",
+      "₹2,500 annual fee (waived on ₹3L annual spend)",
+      "10% discount at partner restaurants",
+      "Priority fraud protection"
+    ],
+    "eligibility_criteria": {
+      "min_age": 25,
+      "max_age": 65,
+      "min_income": 100000,
+      "documents": ["Income Proof (6 months)", "Address Proof", "PAN Card", "Aadhaar Card", "Existing CC statement (if any)"],
+      "kyc_type": "Enhanced KYC"
+    },
+    "interest_rate_range": "36% - 40% p.a. (on revolving credit)",
+    "min_income_required": 100000,
+    "documents_required": ["PAN Card", "Aadhaar Card", "6 Months Bank Statement", "Latest ITR"]
+  },
+  {
+    "id": "PROD-005",
+    "name": "FlexiPersonal Loan",
+    "category": "Loans",
+    "description": "Instant personal loan with minimal documentation. Get up to ₹25L at competitive interest rates with flexible tenure from 12 to 60 months. Disbursement within 4 hours for pre-approved customers.",
+    "features": [
+      "Loan amount: ₹50,000 to ₹25,00,000",
+      "Interest rate from 10.49% p.a.",
+      "Tenure: 12 to 60 months",
+      "No collateral required",
+      "Part-prepayment allowed after 6 months",
+      "Instant disbursal for pre-approved customers",
+      "Digital application process",
+      "Flexible EMI dates"
+    ],
+    "eligibility_criteria": {
+      "min_age": 23,
+      "max_age": 58,
+      "min_income": 30000,
+      "documents": ["Income Proof", "Address Proof", "PAN Card", "Aadhaar Card", "Bank Statements (6 months)"],
+      "kyc_type": "Full KYC"
+    },
+    "interest_rate_range": "10.49% - 18.00% p.a.",
+    "min_income_required": 30000,
+    "documents_required": ["PAN Card", "Aadhaar Card", "6 Months Bank Statement", "Salary Slips (3 months) / ITR"]
+  },
+  {
+    "id": "PROD-006",
+    "name": "DreamHome Loan",
+    "category": "Loans",
+    "description": "Make your dream home a reality with our home loan offering the lowest interest rates in the market. Get up to ₹5 Crore with tenure up to 30 years. Special rates for women borrowers and government employees.",
+    "features": [
+      "Loan amount: ₹5L to ₹5 Crore",
+      "Interest rate from 8.35% p.a.",
+      "Tenure: up to 30 years",
+      "0.05% rate concession for women borrowers",
+      "Special rates for government employees",
+      "No prepayment charges on floating rate",
+      "Free property legal verification",
+      "Tax benefits under Section 24(b) and 80C",
+      "Balance transfer facility available"
+    ],
+    "eligibility_criteria": {
+      "min_age": 23,
+      "max_age": 65,
+      "min_income": 40000,
+      "documents": ["Income Proof (1 year)", "Property Documents", "PAN Card", "Aadhaar Card", "Bank Statements (12 months)"],
+      "kyc_type": "Full KYC + Property Verification"
+    },
+    "interest_rate_range": "8.35% - 9.75% p.a.",
+    "min_income_required": 40000,
+    "documents_required": ["PAN Card", "Aadhaar Card", "12 Months Bank Statement", "Property Agreement", "Salary Slips / ITR (2 years)", "Property Title Documents"]
+  },
+  {
+    "id": "PROD-007",
+    "name": "AutoDrive Car Loan",
+    "category": "Loans",
+    "description": "Drive your dream car with our hassle-free car loan. Up to 100% on-road price financing for new cars. Quick approval within 30 minutes for salaried professionals.",
+    "features": [
+      "Up to 100% on-road price financing",
+      "Interest rate from 8.70% p.a.",
+      "Tenure: 12 to 84 months",
+      "30-minute approval for salaried professionals",
+      "Used car loans also available",
+      "No foreclosure charges after 12 months",
+      "Tie-ups with 20+ car manufacturers",
+      "Free Roadside Assistance (1 year)"
+    ],
+    "eligibility_criteria": {
+      "min_age": 21,
+      "max_age": 65,
+      "min_income": 25000,
+      "documents": ["Income Proof", "Address Proof", "PAN Card", "Aadhaar Card", "Driving License", "Car Quotation"],
+      "kyc_type": "Standard KYC"
+    },
+    "interest_rate_range": "8.70% - 12.50% p.a.",
+    "min_income_required": 25000,
+    "documents_required": ["PAN Card", "Aadhaar Card", "3 Months Salary Slips / ITR", "Proforma Invoice / Quotation", "Driving License"]
+  },
+  {
+    "id": "PROD-008",
+    "name": "SecureGrowth Fixed Deposit",
+    "category": "Deposits",
+    "description": "Lock in attractive interest rates with our fixed deposits. Senior citizens get an additional 0.50% p.a. Choose from flexible tenures ranging from 7 days to 10 years.",
+    "features": [
+      "Interest rates up to 7.25% p.a.",
+      "+0.50% for senior citizens",
+      "Tenure: 7 days to 10 years",
+      "Auto-renewal facility",
+      "Loan against FD up to 90%",
+      "Premature withdrawal allowed",
+      "Quarterly/Monthly interest payout option",
+      "Tax-saving FD (5-year lock-in) under 80C",
+      "Sweep-in/Sweep-out facility"
+    ],
+    "eligibility_criteria": {
+      "min_age": 18,
+      "max_age": 100,
+      "min_income": 0,
+      "documents": ["Aadhaar Card", "PAN Card"],
+      "kyc_type": "Existing account holder / Standard KYC"
+    },
+    "interest_rate_range": "3.50% - 7.25% p.a.",
+    "min_income_required": 0,
+    "documents_required": ["PAN Card (for deposits above ₹50,000)", "Existing Account with Bank"]
+  },
+  {
+    "id": "PROD-009",
+    "name": "WealthBuilder Mutual Fund SIP",
+    "category": "Investments",
+    "description": "Start your wealth creation journey with Systematic Investment Plans. Invest as low as ₹500/month across equity, debt, and hybrid funds. AI-powered fund recommendations based on your risk profile.",
+    "features": [
+      "Start with just ₹500/month",
+      "200+ mutual fund schemes available",
+      "AI-powered risk profiling and recommendations",
+      "Step-up SIP (auto-increase amount annually)",
+      "Instant redemption for liquid funds",
+      "Tax-saving ELSS funds available",
+      "Real-time portfolio tracking",
+      "Auto-debit from savings account",
+      "Goal-based investment planning"
+    ],
+    "eligibility_criteria": {
+      "min_age": 18,
+      "max_age": 100,
+      "min_income": 0,
+      "documents": ["PAN Card", "Aadhaar Card", "Bank Account", "KYC Compliance"],
+      "kyc_type": "eKYC / CKYC"
+    },
+    "interest_rate_range": "Market-linked returns (12-15% historical avg for equity)",
+    "min_income_required": 0,
+    "documents_required": ["PAN Card", "Aadhaar Card", "Cancelled Cheque / Bank Statement"]
+  },
+  {
+    "id": "PROD-010",
+    "name": "ShieldLife Insurance Plan",
+    "category": "Insurance",
+    "description": "Comprehensive life insurance with investment component. Protect your family's future while building long-term wealth. Tax benefits under Section 80C and 10(10D).",
+    "features": [
+      "Life cover up to ₹2 Crore",
+      "Premium starting from ₹5,000/year",
+      "Whole life and term plan options",
+      "Critical illness rider available",
+      "Accidental death benefit rider",
+      "Maturity benefits (for endowment plans)",
+      "Tax benefits under 80C and 10(10D)",
+      "Flexible premium payment terms",
+      "Loan against policy available",
+      "Free look period of 15 days"
+    ],
+    "eligibility_criteria": {
+      "min_age": 18,
+      "max_age": 65,
+      "min_income": 0,
+      "documents": ["Age Proof", "Income Proof", "PAN Card", "Aadhaar Card", "Medical Certificate (for high sum assured)"],
+      "kyc_type": "Insurance KYC + Medical"
+    },
+    "interest_rate_range": "4.0% - 6.0% p.a. (guaranteed) + bonuses",
+    "min_income_required": 0,
+    "documents_required": ["PAN Card", "Aadhaar Card", "Age Proof", "Income Proof", "Medical Reports (if sum assured > ₹50L)"]
+  }
+]
